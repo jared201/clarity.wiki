@@ -1,3 +1,5 @@
 [What is Clarity?](https://github.com/jared201/clarity/wiki/1.-What-is-Clarity%3F)
 
 [The Value Proposition](https://github.com/jared201/clarity/wiki/2.-The-Value-Proposition)
+
+[Package Development Model](https://github.com/jared201/clarity/wiki/3.-Package-Development-Model)
