@@ -5,3 +5,5 @@
 [Package Development Model](https://github.com/jared201/clarity/wiki/3.-Package-Development-Model)
 
 [The Development Process](https://github.com/jared201/clarity/wiki/4.-The-Development-Process)
+
+[Support and Consulting](https://github.com/jared201/clarity/wiki/Support-and-Consulting)
